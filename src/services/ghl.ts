@@ -35,6 +35,8 @@ const KNOWN_TOKENS: Record<string, string> = {
   'IoU6ToP3okYmCe2CKNly': 'pit-93ff841b-eab3-4bb0-9df0-0566d13ee729',
   // Poppy Pro Cleaning
   'n1jnBtlfzNKJC4BdrN2y': 'pit-us-aa5b40ae-0b19-403c-b694-c5a695e0f1f7',
+  // Chloe's Cleaning Company
+  'sqIAajcvKU6qXyi7CQKO': 'pit-us-91b501a6-8e9c-4538-847f-5269ac10bf21',
 };
 
 const KNOWN_PIPELINES: Record<string, { pipelineId: string; stageId: string }> = {
@@ -93,6 +95,11 @@ const KNOWN_PIPELINES: Record<string, { pipelineId: string; stageId: string }> =
     pipelineId: 'M55FemPD2jOiXXEdXvDb',
     stageId: '264fee0e-4909-4ab3-abf0-12ce9080c986', // New Lead
   },
+  // Chloe's Cleaning Company
+  'sqIAajcvKU6qXyi7CQKO': {
+    pipelineId: 'Z7jIHKuwujMQxNHcNR1K',
+    stageId: '11b9ff17-b8b5-402c-b031-14abd5659d13', // New Leads
+  },
 };
 
 const KNOWN_INTAKE_WORKFLOWS: Record<string, string> = {
@@ -116,6 +123,8 @@ const KNOWN_INTAKE_WORKFLOWS: Record<string, string> = {
   '8duUHE4ENvhQTCtg3z6o': '42a1058e-0dbf-4dc8-bed5-d88e9d442d47',
   // Maid Co Cleaning
   'IoU6ToP3okYmCe2CKNly': 'a4f27483-8bda-4ec1-872d-b6b12b6bde0f',
+  // Chloe's Cleaning Company
+  'sqIAajcvKU6qXyi7CQKO': '47fc4362-655d-4b7d-bbdf-8a73b26edea1',
 };
 
 export class GHLService {

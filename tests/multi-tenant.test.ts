@@ -15,8 +15,8 @@ describe('Multi-Tenant Client Registry & Isolation', () => {
     resetClientActivity();
   });
 
-  it('resolves all 11 configured clients by slug (case-insensitive and trimmed)', () => {
-    expect(CLIENTS).toHaveLength(11);
+  it('resolves all 12 configured clients by slug (case-insensitive and trimmed)', () => {
+    expect(CLIENTS).toHaveLength(12);
 
     const expectedSlugs = [
       'jacksonville',
@@ -30,6 +30,7 @@ describe('Multi-Tenant Client Registry & Isolation', () => {
       'rapids',
       'maid-co',
       'poppy-pro',
+      'chloes-cleaning',
     ];
 
     for (const slug of expectedSlugs) {
@@ -58,6 +59,7 @@ describe('Multi-Tenant Client Registry & Isolation', () => {
   it('detects brands cleanly without falling back when no brand matches', () => {
     expect(detectClientByBrandText('New lead from John for Austin Y\'all Maid')?.slug).toBe('austin');
     expect(detectClientByBrandText('Message for Poppy Pro Cleaning')?.slug).toBe('poppy-pro');
+    expect(detectClientByBrandText("New inquiry for Chloe's Cleaning Company")?.slug).toBe('chloes-cleaning');
     expect(detectClientByBrandText('Generic cleaning request with no brand')).toBeUndefined();
   });
 

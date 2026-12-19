@@ -88,6 +88,12 @@ export const CLIENTS: ClientConfig[] = [
     locationId: 'n1jnBtlfzNKJC4BdrN2y',
     brandPattern: /poppy\s*pro(?:\s*clean(?:ing|er)?)?/i,
   },
+  {
+    slug: 'chloes-cleaning',
+    name: "Chloe's Cleaning Company",
+    locationId: 'sqIAajcvKU6qXyi7CQKO',
+    brandPattern: /chloe'?s\s*cleaning/i,
+  },
 ];
 
 const JACKSONVILLE_TYPO_LOCATION_ID = 'EKXbBmGEV6hnLQFQRPc';
